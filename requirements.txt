@@ -1,0 +1,2 @@
+# Core application uses Python standard library only.
+# Optional enhanced terminal output: rich>=13.7

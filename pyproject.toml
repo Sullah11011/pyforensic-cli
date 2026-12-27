@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyforensic-cli"
+version = "1.0.0"
+description = "Linux terminal-based digital forensics investigation toolkit"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+pretty = ["rich>=13.7"]
+
+[project.scripts]
+pyforensic = "pyforensic.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pyforensic*"]
